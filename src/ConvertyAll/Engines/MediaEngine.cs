@@ -1,5 +1,5 @@
-using LocalForge.Infrastructure;using LocalForge.Models;
-namespace LocalForge.Engines;
+using ConvertyAll.Infrastructure;using ConvertyAll.Models;
+namespace ConvertyAll.Engines;
 public sealed class MediaEngine:ExternalEngine {
  readonly bool video; public override string Name=>video?"FFmpeg Video":"FFmpeg Audio";
  static readonly string[] V={"MP4","MKV","WEBM","MOV","AVI","WMV","FLV","MPEG","MPG","TS","M2TS","3GP","OGV","GIF","APNG"};

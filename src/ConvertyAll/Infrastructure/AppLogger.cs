@@ -1,7 +1,7 @@
 using System.Globalization;
 using System.Text;
 
-namespace LocalForge.Infrastructure;
+namespace ConvertyAll.Infrastructure;
 
 /// <summary>Простой файловый журнал без сторонних зависимостей.</summary>
 public static class AppLogger
@@ -9,10 +9,10 @@ public static class AppLogger
     private static readonly object Sync = new();
     private static readonly string LogDirectory = Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-        "LocalForge", "Logs");
+        "ConvertyAll", "Logs");
 
     public static string DirectoryPath => LogDirectory;
-    public static string CurrentLogPath => Path.Combine(LogDirectory, $"localforge-{DateTime.Now:yyyy-MM-dd}.log");
+    public static string CurrentLogPath => Path.Combine(LogDirectory, $"convertyall-{DateTime.Now:yyyy-MM-dd}.log");
 
     public static void Info(string message) => Write("INFO", message);
     public static void Warn(string message) => Write("WARN", message);

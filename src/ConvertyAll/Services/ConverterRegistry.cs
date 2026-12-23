@@ -1,5 +1,5 @@
-using LocalForge.Engines;
-namespace LocalForge.Services;
+using ConvertyAll.Engines;
+namespace ConvertyAll.Services;
 public sealed record ConversionPlan(IReadOnlyList<IConverterEngine> Engines,IReadOnlyList<string> Formats,string Description);
 public sealed class ConverterRegistry {
  readonly List<IConverterEngine> engines=new();

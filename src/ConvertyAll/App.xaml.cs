@@ -1,10 +1,10 @@
 using System.Windows;
-using LocalForge.Infrastructure;
-using LocalForge.Services;
+using ConvertyAll.Infrastructure;
+using ConvertyAll.Services;
 
-namespace LocalForge;
+namespace ConvertyAll;
 
-public partial class App : Application
+public partial class App : System.Windows.Application
 {
     public App()
     {
@@ -28,7 +28,7 @@ public partial class App : Application
             e.SetObserved();
         };
 
-        AppLogger.Info("========== LocalForge запущен ==========");
+        AppLogger.Info("========== ConvertyAll запущен ==========");
         AppLogger.Info($"Версия: {typeof(App).Assembly.GetName().Version}; ОС: {Environment.OSVersion}; .NET: {Environment.Version}; процесс: {(Environment.Is64BitProcess ? "x64" : "x86")}");
     }
 

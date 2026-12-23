@@ -49,7 +49,7 @@ cd ConvertyAll
 Publish the application:
 
 ```
-dotnet publish src\LocalForge\LocalForge.csproj -c Release -r win-x64 --self-contained true -o publish
+dotnet publish src\ConvertyAll\ConvertyAll.csproj -c Release -r win-x64 --self-contained true -o publish
 ```
 
 The published application will be available in the `publish/` directory.
@@ -107,8 +107,8 @@ Application data is stored locally:
 
 | **Data** | **Location** |
 | --- | --- |
-| Settings | `%AppData%\LocalForge\settings.json` |
-| Logs | `%LocalAppData%\LocalForge\Logs` |
+| Settings | `%AppData%\ConvertyAll\settings.json` |
+| Logs | `%LocalAppData%\ConvertyAll\Logs` |
 
 These paths currently retain the previous internal application identifier and may be renamed in a future migration.
 
@@ -123,7 +123,7 @@ ConvertyAll/
 ├── installer/               # Inno Setup configuration
 ├── scripts/                 # Build scripts
 ├── src/
-│   └── LocalForge/          # Current application source directory
+│   └── ConvertyAll/          # Current application source directory
 ├── tools/                   # Optional portable CLI engines
 ├── .gitignore
 ├── CONTRIBUTING.md

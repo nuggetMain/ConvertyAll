@@ -1,5 +1,5 @@
-using LocalForge.Infrastructure;using LocalForge.Models;
-namespace LocalForge.Engines;
+using ConvertyAll.Infrastructure;using ConvertyAll.Models;
+namespace ConvertyAll.Engines;
 public sealed class ImageEngine:ExternalEngine {
  public override string Name=>"ImageMagick";
  static readonly string[] F={"PNG","JPG","JPEG","WEBP","AVIF","JXL","TIFF","BMP","GIF","ICO","TGA","DDS","PSD","SVG","EPS","PDF","HEIC","HEIF","EXR","HDR"};

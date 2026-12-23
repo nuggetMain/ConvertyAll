@@ -1,5 +1,5 @@
-using LocalForge.Infrastructure;using LocalForge.Models;
-namespace LocalForge.Engines;
+using ConvertyAll.Infrastructure;using ConvertyAll.Models;
+namespace ConvertyAll.Engines;
 public sealed class ArchiveEngine:ExternalEngine {
  public override string Name=>"7-Zip";
  static readonly string[] F={"ZIP","7Z","TAR","GZ","BZ2","XZ","ZST"};

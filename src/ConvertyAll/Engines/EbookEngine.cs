@@ -1,5 +1,5 @@
-using LocalForge.Infrastructure;using LocalForge.Models;
-namespace LocalForge.Engines;
+using ConvertyAll.Infrastructure;using ConvertyAll.Models;
+namespace ConvertyAll.Engines;
 public sealed class EbookEngine:ExternalEngine {
  public override string Name=>"Calibre";
  static readonly string[] F={"EPUB","MOBI","AZW3","FB2","PDF","TXT","HTML"};

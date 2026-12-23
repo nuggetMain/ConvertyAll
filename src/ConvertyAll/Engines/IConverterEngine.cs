@@ -1,5 +1,5 @@
-using LocalForge.Models;
-namespace LocalForge.Engines;
+using ConvertyAll.Models;
+namespace ConvertyAll.Engines;
 public interface IConverterEngine {
  string Name {get;}
  bool CanConvert(string sourceFormat,string targetFormat);

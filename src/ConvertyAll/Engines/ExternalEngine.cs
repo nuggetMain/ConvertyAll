@@ -1,5 +1,5 @@
-using LocalForge.Infrastructure; using LocalForge.Models;
-namespace LocalForge.Engines;
+using ConvertyAll.Infrastructure; using ConvertyAll.Models;
+namespace ConvertyAll.Engines;
 public abstract class ExternalEngine : IConverterEngine {
  protected readonly string Executable; protected readonly HashSet<string> Sources; protected readonly HashSet<string> Targets;
  public abstract string Name {get;}

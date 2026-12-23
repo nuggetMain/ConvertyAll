@@ -1,7 +1,7 @@
 using System.Diagnostics;
 using System.Text;
 
-namespace LocalForge.Infrastructure;
+namespace ConvertyAll.Infrastructure;
 
 public sealed record ProcessResult(int ExitCode, string StdOut, string StdErr);
 

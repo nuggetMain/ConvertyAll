@@ -1,17 +1,17 @@
 using System.Text.Json;
 using Microsoft.Win32;
-using LocalForge.Models;
+using ConvertyAll.Models;
 
-namespace LocalForge.Services;
+namespace ConvertyAll.Services;
 
 public sealed class SettingsService
 {
     readonly string path = Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
-        "LocalForge", "settings.json");
+        "ConvertyAll", "settings.json");
 
     const string RunKeyPath = @"Software\Microsoft\Windows\CurrentVersion\Run";
-    const string RunValueName = "LocalForge";
+    const string RunValueName = "ConvertyAll";
 
     public AppSettings Load()
     {
@@ -43,7 +43,7 @@ public sealed class SettingsService
         {
             var executable = Environment.ProcessPath;
             if (string.IsNullOrWhiteSpace(executable))
-                throw new InvalidOperationException("Не удалось определить путь к LocalForge.exe.");
+                throw new InvalidOperationException("Не удалось определить путь к ConvertyAll.exe.");
 
             key.SetValue(RunValueName, startInTray ? $"\"{executable}\" --tray" : $"\"{executable}\"");
         }

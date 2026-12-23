@@ -1,5 +1,5 @@
-using LocalForge.Infrastructure;using LocalForge.Models;
-namespace LocalForge.Engines;
+using ConvertyAll.Infrastructure;using ConvertyAll.Models;
+namespace ConvertyAll.Engines;
 public sealed class PandocEngine:ExternalEngine {
  public override string Name=>"Pandoc";
  static readonly string[] F={"MD","HTML","RST","TEX","ORG","ASCIIDOC","DOCX","ODT","RTF","EPUB","FB2","TXT"};

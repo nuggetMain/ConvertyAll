@@ -4,11 +4,11 @@ using System.Diagnostics;
 using System.IO;
 using System.Windows;
 using Forms = System.Windows.Forms;
-using LocalForge.Infrastructure;
-using LocalForge.Models;
-using LocalForge.Services;
+using ConvertyAll.Infrastructure;
+using ConvertyAll.Models;
+using ConvertyAll.Services;
 
-namespace LocalForge;
+namespace ConvertyAll;
 
 public sealed class QueueItem
 {
@@ -46,13 +46,13 @@ public partial class MainWindow : Window
     void InitializeTrayIcon()
     {
         var menu = new Forms.ContextMenuStrip();
-        menu.Items.Add("Открыть LocalForge", null, (_, _) => ShowFromTray());
+        menu.Items.Add("Открыть ConvertyAll", null, (_, _) => ShowFromTray());
         menu.Items.Add(new Forms.ToolStripSeparator());
         menu.Items.Add("Выход", null, (_, _) => ExitApplication());
 
         trayIcon = new Forms.NotifyIcon
         {
-            Text = "LocalForge",
+            Text = "ConvertyAll",
             Icon = System.Drawing.SystemIcons.Application,
             ContextMenuStrip = menu,
             Visible = true
@@ -65,7 +65,7 @@ public partial class MainWindow : Window
         if (trayIcon == null) return;
         Hide();
         trayIcon.Visible = true;
-        AppLogger.Info("Окно LocalForge скрыто в системный трей.");
+        AppLogger.Info("Окно ConvertyAll скрыто в системный трей.");
     }
 
     void ShowFromTray()
@@ -73,7 +73,7 @@ public partial class MainWindow : Window
         Show();
         WindowState = WindowState.Normal;
         Activate();
-        AppLogger.Info("Окно LocalForge восстановлено из системного трея.");
+        AppLogger.Info("Окно ConvertyAll восстановлено из системного трея.");
     }
 
     void ExitApplication()
@@ -151,9 +151,9 @@ public partial class MainWindow : Window
         if (d.ShowDialog() == System.Windows.Forms.DialogResult.OK) AddPaths(new[] { d.SelectedPath });
     }
 
-    void Window_DragOver(object s, DragEventArgs e) => e.Effects = e.Data.GetDataPresent(DataFormats.FileDrop) ? DragDropEffects.Copy : DragDropEffects.None;
+    void Window_DragOver(object s, System.Windows.DragEventArgs e) => e.Effects = e.Data.GetDataPresent(DataFormats.FileDrop) ? DragDropEffects.Copy : DragDropEffects.None;
 
-    void Window_Drop(object s, DragEventArgs e)
+    void Window_Drop(object s, System.Windows.DragEventArgs e)
     {
         if (e.Data.GetData(DataFormats.FileDrop) is string[] a)
         {
@@ -227,7 +227,7 @@ public partial class MainWindow : Window
         catch (Exception ex)
         {
             AppLogger.Error("Критическая ошибка пакетной конвертации.", ex);
-            MessageBox.Show(ex.Message, "Ошибка LocalForge", MessageBoxButton.OK, MessageBoxImage.Error);
+            MessageBox.Show(ex.Message, "Ошибка ConvertyAll", MessageBoxButton.OK, MessageBoxImage.Error);
         }
         finally
         {
@@ -263,7 +263,7 @@ public partial class MainWindow : Window
         catch (Exception ex)
         {
             AppLogger.Error("Не удалось открыть папку журналов.", ex);
-            MessageBox.Show($"Не удалось открыть папку журналов:\n{AppLogger.DirectoryPath}\n\n{ex.Message}", "LocalForge", MessageBoxButton.OK, MessageBoxImage.Warning);
+            MessageBox.Show($"Не удалось открыть папку журналов:\n{AppLogger.DirectoryPath}\n\n{ex.Message}", "ConvertyAll", MessageBoxButton.OK, MessageBoxImage.Warning);
         }
     }
 

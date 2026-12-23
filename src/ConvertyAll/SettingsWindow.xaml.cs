@@ -1,8 +1,8 @@
 using System.Windows;
-using LocalForge.Models;
-using LocalForge.Services;
+using ConvertyAll.Models;
+using ConvertyAll.Services;
 
-namespace LocalForge;
+namespace ConvertyAll;
 
 public partial class SettingsWindow : Window
 {
@@ -44,7 +44,7 @@ public partial class SettingsWindow : Window
         catch (Exception ex)
         {
             MessageBox.Show($"Не удалось применить автозапуск Windows: {ex.Message}",
-                "LocalForge", MessageBoxButton.OK, MessageBoxImage.Warning);
+                "ConvertyAll", MessageBoxButton.OK, MessageBoxImage.Warning);
         }
     }
 }

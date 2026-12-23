@@ -1,4 +1,4 @@
-namespace LocalForge.Models;
+namespace ConvertyAll.Models;
 public sealed class ConversionJob {
  public required string SourcePath {get;init;} public required string TargetFormat {get;init;}
  public required string OutputPath {get;init;} public string? DetectedFormat {get;set;}

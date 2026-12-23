@@ -1,5 +1,5 @@
-using LocalForge.Models;
-namespace LocalForge.Engines;
+using ConvertyAll.Models;
+namespace ConvertyAll.Engines;
 public sealed class SubtitleEngine:IConverterEngine {
  public string Name=>"Встроенный конвертер субтитров";
  static readonly HashSet<string> F=new(new[]{"SRT","ASS","SSA","VTT","SBV","LRC"},StringComparer.OrdinalIgnoreCase);
