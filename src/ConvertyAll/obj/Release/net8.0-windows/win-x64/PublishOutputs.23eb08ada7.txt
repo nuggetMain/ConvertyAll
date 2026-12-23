@@ -1,0 +1,2 @@
+C:\!Code everything\ConvertyAll\publish\ConvertyAll.pdb
+C:\!Code everything\ConvertyAll\publish\ConvertyAll.exe
